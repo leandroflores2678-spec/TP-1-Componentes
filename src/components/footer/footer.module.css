@@ -1,0 +1,15 @@
+.footer {
+  background-color: #003366;
+  color: white;
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.texto {
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.anio {
+  font-size: 0.9rem;
+}
